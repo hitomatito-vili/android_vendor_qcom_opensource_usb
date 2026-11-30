@@ -2055,16 +2055,6 @@ on property:vendor.usb.uvc.function.init=1
 333333
 416666
 666666"
-    # advertise 1080p resolution for webcam encoded as mjpeg
-    mkdir /config/usb_gadget/g1/functions/uvc.0/streaming/mjpeg/m/1080p
-    write /config/usb_gadget/g1/functions/uvc.0/streaming/mjpeg/m/1080p/wHeight 1080
-    write /config/usb_gadget/g1/functions/uvc.0/streaming/mjpeg/m/1080p/wWidth 1920
-    write /config/usb_gadget/g1/functions/uvc.0/streaming/mjpeg/m/1080p/dwMaxVideoFrameBufferSize 4147200
-    write /config/usb_gadget/g1/functions/uvc.0/streaming/mjpeg/m/1080p/dwDefaultFrameInterval 333333
-    write /config/usb_gadget/g1/functions/uvc.0/streaming/mjpeg/m/1080p/dwFrameInterval "166666
-333333
-416666
-666666"
     # TODO: Add uncompressed streams
     # setup streaming params
     mkdir /config/usb_gadget/g1/functions/uvc.0/streaming/header/h
